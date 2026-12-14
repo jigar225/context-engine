@@ -1,0 +1,12 @@
+# Public repo: only these are shared. Everything else (notes, reports, benchmarks
+# built from real chats) stays on this machine.
+/*
+!/.gitignore
+!/README.md
+!/prompt/
+!/engine/
+/engine/prototype/
+/engine/skill/
+.DS_Store
+__pycache__/
+*.pyc
